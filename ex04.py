@@ -1,0 +1,11 @@
+nome = input("Qual é o seu nome? ")
+idade = int(input("Qual a sua idade? "))
+altura = float(input("Qual a sua altura? "))
+cidade = str(input("Qual a cidade que você mora? "))
+trabalho = bool(int(input("Você está trabalhando? Digite 1 para sim ou 0 para não: ")))
+
+print(str(nome) + ":" + str(type(nome)))
+print(str(idade) + ":" + str(type(idade)))
+print(str(altura) + ":" + str(type(altura)))
+print(str(cidade) + ":" + str(type(cidade)))
+print(str(trabalho) + ":" + str(type(trabalho)))

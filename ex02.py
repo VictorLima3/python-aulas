@@ -1,13 +1,7 @@
-nome = "Victor"
-idade = 33
-altura = 1.80
-estudando_python = True
+print("7" + "9")
 
-print("")
-print(type(nome))
-print(idade)
-print(altura)
-print(estudando_python)
+# Apresenta uma concatenação que será 79, pois está representando um texto e não uma soma
 
-print(7 + 9)
-#print("Tenho" + 25 + "anos")
+print("Tenho" + 25 + "anos")
+
+# Dará erro de tipo, não é permitido a concatenação de str e int
